@@ -1,0 +1,200 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.focusguard"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Permissions pour la lecture du vrai temps d'écran système -->
+12    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+12-->D:\Projet_Android\app\src\main\AndroidManifest.xml:6:5-8:47
+12-->D:\Projet_Android\app\src\main\AndroidManifest.xml:7:9-62
+13
+14    <!-- Permission pour afficher par-dessus les autres applications -->
+15    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+15-->D:\Projet_Android\app\src\main\AndroidManifest.xml:11:5-78
+15-->D:\Projet_Android\app\src\main\AndroidManifest.xml:11:22-75
+16
+17    <permission
+17-->[androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\transforms-3\69031d9de34e6ae4e80492f7a424b6d1\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+18        android:name="com.example.focusguard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\transforms-3\69031d9de34e6ae4e80492f7a424b6d1\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\transforms-3\69031d9de34e6ae4e80492f7a424b6d1\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.example.focusguard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\transforms-3\69031d9de34e6ae4e80492f7a424b6d1\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\transforms-3\69031d9de34e6ae4e80492f7a424b6d1\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->D:\Projet_Android\app\src\main\AndroidManifest.xml:13:5-62:19
+24        android:allowBackup="true"
+24-->D:\Projet_Android\app\src\main\AndroidManifest.xml:14:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.9.0] C:\Users\user\.gradle\caches\transforms-3\69031d9de34e6ae4e80492f7a424b6d1\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:icon="@drawable/ic_focus_logo"
+28-->D:\Projet_Android\app\src\main\AndroidManifest.xml:15:9-47
+29        android:label="@string/app_name"
+29-->D:\Projet_Android\app\src\main\AndroidManifest.xml:16:9-41
+30        android:roundIcon="@drawable/ic_focus_logo"
+30-->D:\Projet_Android\app\src\main\AndroidManifest.xml:17:9-52
+31        android:supportsRtl="true"
+31-->D:\Projet_Android\app\src\main\AndroidManifest.xml:18:9-35
+32        android:testOnly="true"
+33        android:theme="@style/Theme.FocusGuard" >
+33-->D:\Projet_Android\app\src\main\AndroidManifest.xml:19:9-48
+34
+35        <!-- Activité 1 : Écran de connexion (lanceur) -->
+36        <activity
+36-->D:\Projet_Android\app\src\main\AndroidManifest.xml:23:9-30:20
+37            android:name="com.example.focusguard.LoginActivity"
+37-->D:\Projet_Android\app\src\main\AndroidManifest.xml:24:13-42
+38            android:exported="true" >
+38-->D:\Projet_Android\app\src\main\AndroidManifest.xml:25:13-36
+39            <intent-filter>
+39-->D:\Projet_Android\app\src\main\AndroidManifest.xml:26:13-29:29
+40                <action android:name="android.intent.action.MAIN" />
+40-->D:\Projet_Android\app\src\main\AndroidManifest.xml:27:17-69
+40-->D:\Projet_Android\app\src\main\AndroidManifest.xml:27:25-66
+41
+42                <category android:name="android.intent.category.LAUNCHER" />
+42-->D:\Projet_Android\app\src\main\AndroidManifest.xml:28:17-77
+42-->D:\Projet_Android\app\src\main\AndroidManifest.xml:28:27-74
+43            </intent-filter>
+44        </activity>
+45
+46        <!-- Activité 2 : Tableau de bord principal -->
+47        <activity
+47-->D:\Projet_Android\app\src\main\AndroidManifest.xml:33:9-75
+48            android:name="com.example.focusguard.MainActivity"
+48-->D:\Projet_Android\app\src\main\AndroidManifest.xml:33:19-47
+49            android:exported="false" />
+49-->D:\Projet_Android\app\src\main\AndroidManifest.xml:33:48-72
+50
+51        <!-- Activité 3 : Suivi du temps par application -->
+52        <activity
+52-->D:\Projet_Android\app\src\main\AndroidManifest.xml:36:9-79
+53            android:name="com.example.focusguard.AppUsageActivity"
+53-->D:\Projet_Android\app\src\main\AndroidManifest.xml:36:19-51
+54            android:exported="false" />
+54-->D:\Projet_Android\app\src\main\AndroidManifest.xml:36:52-76
+55
+56        <!-- Activité 4 : Configuration des limites -->
+57        <activity
+57-->D:\Projet_Android\app\src\main\AndroidManifest.xml:39:9-79
+58            android:name="com.example.focusguard.SetLimitActivity"
+58-->D:\Projet_Android\app\src\main\AndroidManifest.xml:39:19-51
+59            android:exported="false" />
+59-->D:\Projet_Android\app\src\main\AndroidManifest.xml:39:52-76
+60
+61        <!-- VRAI ÉCRAN DE VERROUILLAGE SYSTÈME (Plein écran) -->
+62        <activity
+62-->D:\Projet_Android\app\src\main\AndroidManifest.xml:42:9-46:55
+63            android:name="com.example.focusguard.LockActivity"
+63-->D:\Projet_Android\app\src\main\AndroidManifest.xml:43:13-41
+64            android:exported="false"
+64-->D:\Projet_Android\app\src\main\AndroidManifest.xml:44:13-37
+65            android:launchMode="singleTask"
+65-->D:\Projet_Android\app\src\main\AndroidManifest.xml:45:13-44
+66            android:theme="@style/Theme.FocusGuard" />
+66-->D:\Projet_Android\app\src\main\AndroidManifest.xml:46:13-52
+67
+68        <!-- SERVICE SYSTÈME DE BLOCAGE RÉEL EN ARRIÈRE-PLAN -->
+69        <service
+69-->D:\Projet_Android\app\src\main\AndroidManifest.xml:49:9-60:19
+70            android:name="com.example.focusguard.AppBlockerService"
+70-->D:\Projet_Android\app\src\main\AndroidManifest.xml:50:13-46
+71            android:exported="true"
+71-->D:\Projet_Android\app\src\main\AndroidManifest.xml:51:13-36
+72            android:label="FocusGuard Blocker Service"
+72-->D:\Projet_Android\app\src\main\AndroidManifest.xml:52:13-55
+73            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+73-->D:\Projet_Android\app\src\main\AndroidManifest.xml:53:13-79
+74            <intent-filter>
+74-->D:\Projet_Android\app\src\main\AndroidManifest.xml:54:13-56:29
+75                <action android:name="android.accessibilityservice.AccessibilityService" />
+75-->D:\Projet_Android\app\src\main\AndroidManifest.xml:55:17-92
+75-->D:\Projet_Android\app\src\main\AndroidManifest.xml:55:25-89
+76            </intent-filter>
+77
+78            <meta-data
+78-->D:\Projet_Android\app\src\main\AndroidManifest.xml:57:13-59:72
+79                android:name="android.accessibilityservice"
+79-->D:\Projet_Android\app\src\main\AndroidManifest.xml:58:17-60
+80                android:resource="@xml/accessibility_service_config" />
+80-->D:\Projet_Android\app\src\main\AndroidManifest.xml:59:17-69
+81        </service>
+82
+83        <provider
+83-->[androidx.emoji2:emoji2:1.2.0] C:\Users\user\.gradle\caches\transforms-3\986cb90b811bf58fb8e8ff4e6584552d\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+84            android:name="androidx.startup.InitializationProvider"
+84-->[androidx.emoji2:emoji2:1.2.0] C:\Users\user\.gradle\caches\transforms-3\986cb90b811bf58fb8e8ff4e6584552d\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+85            android:authorities="com.example.focusguard.androidx-startup"
+85-->[androidx.emoji2:emoji2:1.2.0] C:\Users\user\.gradle\caches\transforms-3\986cb90b811bf58fb8e8ff4e6584552d\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+86            android:exported="false" >
+86-->[androidx.emoji2:emoji2:1.2.0] C:\Users\user\.gradle\caches\transforms-3\986cb90b811bf58fb8e8ff4e6584552d\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+87            <meta-data
+87-->[androidx.emoji2:emoji2:1.2.0] C:\Users\user\.gradle\caches\transforms-3\986cb90b811bf58fb8e8ff4e6584552d\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+88                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+88-->[androidx.emoji2:emoji2:1.2.0] C:\Users\user\.gradle\caches\transforms-3\986cb90b811bf58fb8e8ff4e6584552d\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+89                android:value="androidx.startup" />
+89-->[androidx.emoji2:emoji2:1.2.0] C:\Users\user\.gradle\caches\transforms-3\986cb90b811bf58fb8e8ff4e6584552d\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+90            <meta-data
+90-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\user\.gradle\caches\transforms-3\6e8a5b813c4f665d15cd61be7df27f51\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+91                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+91-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\user\.gradle\caches\transforms-3\6e8a5b813c4f665d15cd61be7df27f51\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+92                android:value="androidx.startup" />
+92-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\user\.gradle\caches\transforms-3\6e8a5b813c4f665d15cd61be7df27f51\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+93            <meta-data
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+94                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+95                android:value="androidx.startup" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+96        </provider>
+97
+98        <receiver
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+99            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+100            android:directBootAware="false"
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+101            android:enabled="true"
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+102            android:exported="true"
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+103            android:permission="android.permission.DUMP" >
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+104            <intent-filter>
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+105                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+106            </intent-filter>
+107            <intent-filter>
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+108                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+109            </intent-filter>
+110            <intent-filter>
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+111                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+112            </intent-filter>
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+114                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\user\.gradle\caches\transforms-3\92e8251532aef0a688bfdf15bbedba07\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+115            </intent-filter>
+116        </receiver>
+117    </application>
+118
+119</manifest>
